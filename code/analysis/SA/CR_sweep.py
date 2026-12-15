@@ -1,7 +1,7 @@
 import pandas as pd, numpy as np
 from matplotlib import pyplot as plt
 
-df = pd.read_csv('SA_CR_sweep_data/runs_LayoutSeed43.csv')
+df = pd.read_csv('code/data/SA/CR_sweep/runs_LayoutSeed42.csv')
 
 g = df.groupby('CR')['E_min'].agg(['mean', 'std', 'count'])
 

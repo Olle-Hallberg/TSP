@@ -1,10 +1,10 @@
 import pandas as pd, numpy as np
 from matplotlib import pyplot as plt
 
-layout_seed = 43
+layout_seed = 42
 budget = 5_000_000
 
-df = pd.read_csv(f'SA_T_length_sweep_data/runs_LayoutSeed{layout_seed}.csv')
+df = pd.read_csv(f'code/data/SA/T_length_sweep/runs_LayoutSeed{layout_seed}.csv')
 df = df[(df['layout_seed'] == layout_seed) & (df['num_moves'] == budget)]
 
 g = df.groupby('T_length')['E_min'].agg(['mean', 'std', 'min', 'count'])

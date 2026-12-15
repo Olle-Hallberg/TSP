@@ -1,9 +1,9 @@
 import pandas as pd, numpy as np
 from matplotlib import pyplot as plt
 
-layout_seed = 43
+layout_seed = 42
 
-df = pd.read_csv(f'SA_num_T_sweep_data/runs_LayoutSeed{layout_seed}.csv')
+df = pd.read_csv(f'code/data/SA/num_T_sweep/runs_LayoutSeed{layout_seed}.csv')
 df = df[(df['layout_seed'] == layout_seed) & (df['T_length'] == 9900)]
 
 g = df.groupby('num_moves')['E_min'].agg(['mean', 'std', 'min', 'count'])

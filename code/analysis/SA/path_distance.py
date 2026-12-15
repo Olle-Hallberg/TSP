@@ -4,7 +4,7 @@ from matplotlib import pyplot as plt
 from matplotlib.collections import LineCollection
 
 run_id = 'LayoutSeed42_SASeed1042_numCities100_numT253_T00.15_TLength100000_CR0.99'
-traj = pd.read_csv(f'new_SA_data/traj/{run_id}.csv')
+traj = pd.read_csv(f'code/new_SA_data/traj/{run_id}.csv')
 
 def plot_path(ax, cities, title):
     '''Plots closed path though all cities'''
@@ -15,7 +15,7 @@ def plot_path(ax, cities, title):
     ax.set_ylabel('y')
     ax.set_aspect('equal')
 
-with np.load(f'new_SA_data/tours/{run_id}.npz') as df:
+with np.load(f'code/new_SA_data/tours/{run_id}.npz') as df:
     fig, axs = plt.subplots(1, 2)
     plot_path(axs[0], df['cities_init'], 'Initial')
     plot_path(axs[1], df['cities_min'], 'Best')

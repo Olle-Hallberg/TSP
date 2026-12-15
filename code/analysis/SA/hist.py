@@ -1,7 +1,7 @@
 import pandas as pd, numpy as np
 from matplotlib import pyplot as plt
 
-df = pd.read_csv('SA_data_hist/runs_LayoutSeed43.csv')
+df = pd.read_csv('code/data/SA/hist/runs_LayoutSeed42.csv')
 
 table = df.groupby('layout_seed').agg(
     mean=('E_min', 'mean'), std=('E_min', 'std'), best=('E_min', 'min'),

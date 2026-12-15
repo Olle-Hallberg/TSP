@@ -2,8 +2,8 @@ import numpy as np, pandas as pd
 from matplotlib import pyplot as plt
 from matplotlib.collections import LineCollection
 
-run_id = 'LayoutSeed42_PTSeed1042_numReplicas10_CitiesPerReplica100_Tmin0.0015_Tmax0.015_numSwap253000_SwapLength100'
-traj = pd.read_csv(f'new_PT_data/traj/{run_id}.csv')
+run_id = 'LayoutSeed42_PTSeed1042_numReplicas10_CitiesPerReplica100_Tmin0.0015_Tmax0.015_numSwap25300_SwapLength100'
+traj = pd.read_csv(f'code/new_PT_data/traj/{run_id}.csv')
 
 def plot_path(ax, cities, title):
     '''Plots closed path though all cities'''
@@ -14,13 +14,13 @@ def plot_path(ax, cities, title):
     ax.set_ylabel('y')
     ax.set_aspect('equal')
 
-with np.load(f'new_PT_data/tours/{run_id}.npz') as df:
+with np.load(f'code/new_PT_data/tours/{run_id}.npz') as df:
     fig, axs = plt.subplots(1, 2)
     plot_path(axs[0], df['replicas_init'][0], 'Initial')
     plot_path(axs[1], df['cities_min'], 'Best')
 plt.show()
 
-df = np.load(f'new_PT_data/tours/{run_id}.npz')
+df = np.load(f'code/new_PT_data/tours/{run_id}.npz')
 n, acc, Ts = df['swap_trials'], df['swap_acc'], df['Ts']
 M = len(Ts)
 

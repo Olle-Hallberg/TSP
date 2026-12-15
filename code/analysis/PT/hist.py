@@ -1,7 +1,7 @@
 import pandas as pd, numpy as np
 from matplotlib import pyplot as plt
 
-df = pd.read_csv('PT_data_hist/runs_LayoutSeed42.csv')
+df = pd.read_csv('code/data/PT/hist/runs_LayoutSeed42.csv')
 
 keys = ['layout_seed', 'T_min', 'T_max']
 table = df.groupby(keys).agg(
