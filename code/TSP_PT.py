@@ -212,7 +212,7 @@ if __name__ == '__main__':
 
     num_replicas = 10
     cities_per_replica = 100
-    num_swap = 25_3000
+    num_swap = 25_300
     swap_length = 100
     T_max = 1.5/cities_per_replica
     T_min = T_max*1e-1

@@ -1,0 +1,2 @@
+run_id,layout_seed,PT_seed,num_replicas,cities_per_replica,T_min,T_max,num_swap,swap_length,rec_freq,E_init,E_min,T_at_min,swap_ratio,num_moves,num_moves_per_replica,E_err_max,runtime
+LayoutSeed42_PTSeed1042_numReplicas10_CitiesPerReplica100_Tmin0.0015_Tmax0.015_numSwap25300_SwapLength100,42,1042,10,100,0.0015,0.015,25300,100,1,54.275615475871184,10.206310177035657,0.0015,0.33687747035573123,25300000,2530000,8.171241461241152e-14,1.1553042919840664
