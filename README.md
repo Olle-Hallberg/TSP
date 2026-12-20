@@ -2,13 +2,20 @@
 
 Optimization of the traveling salesman problem (TSP) using simulated annealing (SA) and parallel tempering (PT).
 
-`N` cities are placed at random in the unit square. The "energy" is the length of the closed tour through all cities,
-
-    H = sum_i || r_i - r_(i+1) ||,    r_(N+1) = r_1,
-
-and the Monte Carlo move is to swap the order in which two randomly chosen cities are visited. Both algorithms use the Metropolis acceptance rule. The code is written in Python and accelerated with Numba.
+`N` cities are placed at random in the unit square. The "energy" is the length of the closed tour through all cities and the Monte Carlo move is to swap the order in which two randomly chosen cities are visited. Both algorithms use the Metropolis acceptance rule. The code is written in Python and accelerated with Numba.
 
 This was the final project of SI2530 Computational Physics at KTH. The method, the parameter studies and the results are described in [`report.pdf`](report.pdf).
+
+<table>
+  <tr>
+    <td><img src="images/init_best.png" alt="Initial and best tour" width="100%"></td>
+    <td><img src="images/dist_temp.png" alt="Tour length against step" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center">Initial tour (left) and best tour found (right).</td>
+    <td align="center">Tour length during the run, colored by temperature.</td>
+  </tr>
+</table>
 
 ## Repository layout
 
